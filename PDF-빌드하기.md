@@ -8,7 +8,10 @@
 * 폰트 예제 
     - http://www.nixgon.com/nixgon-fonts
 ```
-\setsansfont{NIXGONM-Vb}[Scale=MatchLowercase, Ligatures=TeX]
+\setsansfont{NIXGONM-Vb}[Scale=1.3, Ligatures=TeX]
+\setmonofont{NIXGONM-Vb}[Scale=1.3, Ligatures=TeX]
+\renewcommand{\familydefault}{\sfdefault}
+\renewcommand{\baselinestretch}{1.8}
 ```
 
 ### 맥에서 생성하기
