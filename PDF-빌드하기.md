@@ -1,4 +1,8 @@
-### 텍 한글 설정
+# TeX
+ - http://www.tug.org/
+ - http://www.ktug.org/
+
+### 텍 sty 한글 설정
 `translate-doc/deps/v0.7/Documenter/assets/latex/documenter.sty` 파일의 `setsansfont`를 고칩니다.
 
 * 폰트 예제 
@@ -7,7 +11,7 @@
 \setsansfont{NIXGONM-Vb}[Scale=MatchLowercase, Ligatures=TeX]
 ```
 
-### 맥
+### 맥에서 생성하기
 ```
 $ sudo tlmgr update --self
 
