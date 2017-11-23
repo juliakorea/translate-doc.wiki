@@ -1,8 +1,8 @@
 ### 텍 한글 설정
 `translate-doc/deps/v0.7/Documenter/assets/latex/documenter.sty` 파일의 `setsansfont`를 고칩니다.
 
- * 닉스곤 폰트 예제 
-  - http://www.nixgon.com/nixgon-fonts
+* 폰트 예제 
+    - http://www.nixgon.com/nixgon-fonts
 ```
 \setsansfont{NIXGONM-Vb}[Scale=MatchLowercase, Ligatures=TeX]
 ```
