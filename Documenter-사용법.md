@@ -12,7 +12,7 @@
 ...
 ```
 `Broadcasting`을 참조할 수 없다는 메시지입니다.
-`src/manual/array.md` 파일을 열어
+`src/manual/arrays.md` 파일을 열어
 ```
 ### [브로드캐스팅](@id Broadcasting)
 ```
