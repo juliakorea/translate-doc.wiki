@@ -18,6 +18,8 @@
 ```
 이런 식으로 다른 문서에서 크로스 참조가 되도록 해주면 됩니다.
 
+`@id`를 지정하였다면 `[브로드캐스팅](@ref Broadcasting)을 보세요` 이런 식으로 참조를 걸면 됩니다.
+
 참조를 할때 사용하는 `@ref`와 `@id`는 다음 문서를 참고하세요.
  - https://juliadocs.github.io/Documenter.jl/latest/man/syntax/#@ref-link-1
  - https://juliadocs.github.io/Documenter.jl/latest/man/syntax/#Duplicate-Headers-1
