@@ -79,7 +79,7 @@ julia> 3 +̂ₐ″ 4
     둘러 싼 코드는 공통으로 이들에 적용됩니다 ([#23168](https://github.com/JuliaLang/julia/issues/23168)).
 
   * `missing` 싱글턴 객체(`Missing` 타입)는 누락된 값을 표현하는데 씁니다 ([#24653](https://github.com/JuliaLang/julia/issues/24653)).
-    표준 연산자와 수학 함수를 통해 사용되며 세개의 상태를 갖는 로직을 구현합니다.
+    표준 연산자와 수학 함수를 통해 전달되며 세개의 상태를 갖는 로직을 구현합니다.
     SQL의 `NULL`과 R의 `NA`와 비슷합니다.
 
   * 점(.)을 사용한 필드 접근은 `Base.getproperty`와 `Base.setproperty!`를 오버로딩하여 확장할 수 있습니다 ([#1974](https://github.com/JuliaLang/julia/issues/1974)).
