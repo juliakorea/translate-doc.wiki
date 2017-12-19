@@ -66,10 +66,10 @@ julia> f(; a=1, b=2)
   * 사용자 정의 infix 연산자를 유니코드 결합 기호, 부호, 윗/아래 첨자로 정의할 수 있습니다.
     예를 들어 `+̂ₐ″`는 `+`와 같은 우선순위의 infix 연산자로 파싱 됩니다 ([#22089](https://github.com/JuliaLang/julia/issues/22089)).
 ```julia
-julia> +̂ₐ = +
+julia> `+̂ₐ` = +
 + (generic function with 177 methods)
 
-julia> 3 +̂ₐ 4
+julia> 3 `+̂ₐ` 4
 7
 ```
 
