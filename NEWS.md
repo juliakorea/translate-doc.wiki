@@ -30,7 +30,7 @@ help?> @isdefined
 
   * 함수 인자에서 터플 배분(destructuring): `(x, y)`와 같은 표현을 함수 인자 이름에 사용하면,
     `x`와 `y`라는 지역 변수로 인자를 배분합니다. 할당문처럼요 `(x, y) = arg` ([#6614](https://github.com/JuliaLang/julia/issues/6614))
-   - http://juliakorea.github.io/ko/manual/functions.html#Argument-destructuring-1
+     - http://juliakorea.github.io/ko/manual/functions.html#Argument-destructuring-1
 ```julia
 julia> minmax(x, y) = (y < x) ? (y, x) : (x, y)
 
