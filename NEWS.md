@@ -40,7 +40,7 @@ julia> range(minmax(10, 2))
 8
 ```
 
-  * 네임드 터플(이름을 갖는 터플, named tuples). 문법은 `(a=1, b=2)` 이런 식입니다. 터플처럼 쓰면 되는데,
+  * 네임드 터플(이름을 갖는 터플, named tuples). 문법은 `(a=1, b=2)` 이런 식입니다. 터플처럼 쓰면 되는데
     .이름 `t.a` 이런 식으로 해당 요소에 접근할 수 있습니다 ([#22194](https://github.com/JuliaLang/julia/issues/22194)).
     - http://juliakorea.github.io/ko/manual/functions.html#Named-Tuples-1
 ```julia
@@ -89,8 +89,8 @@ help?> Base.getproperty
 
   The syntax a.b calls getproperty(a, :b).
 
-julia> function Base.getproperty(a::Array, sym::Symbol)
-           if :count == sym
+julia> function Base.getproperty(a::Array, name::Symbol)
+           if :count == name
                length(a)
            end
        end
