@@ -1,17 +1,44 @@
 https://github.com/JuliaLang/julia/blob/master/NEWS.md 번역
 
-Julia v0.7.0 Release Notes
-==========================
+Julia v0.7.0 릴리즈 노트
+=====================
 
-New language features
----------------------
+새로 추가된 기능
+------------
 
-  * Local variables can be tested for being defined
-    using the new `@isdefined variable` macro ([#22281]).
+  * 지역 변수가 정의되었는지 알아볼 때 `@isdefined 변수이름` 매크로를 사용합니다 ([#22281](https://github.com/JuliaLang/julia/pull/22281)).
+```julia
+help?> @isdefined
+  @isdefined s -> Bool
 
-  * Destructuring in function arguments: when an expression such as `(x, y)` is used as
-    a function argument name, the argument is unpacked into local variables `x` and `y`
-    as in the assignment `(x, y) = arg` ([#6614]).
+  Tests whether variable s is defined in the current scope.
+
+  Examples
+  ≡≡≡≡≡≡≡≡≡≡
+
+  julia> function f()
+             println(@isdefined x)
+             x = 3
+             println(@isdefined x)
+         end
+  f (generic function with 1 method)
+
+  julia> f()
+  false
+  true
+```
+
+  * 함수 인자에서 터플 배분(destructuring): `(x, y)`와 같은 표현을 함수 인자 이름에 사용하면,
+    `x`와 `y`라는 지역 변수로 인자를 배분합니다. 할당문처럼요 `(x, y) = arg` ([#6614](https://github.com/JuliaLang/julia/issues/6614))
+   - http://juliakorea.github.io/ko/manual/functions.html#Argument-destructuring-1
+```julia
+julia> minmax(x, y) = (y < x) ? (y, x) : (x, y)
+
+julia> range((min, max)) = max - min
+
+julia> range(minmax(10, 2))
+8
+```
 
   * Named tuples, with the syntax `(a=1, b=2)`. These behave very similarly to tuples,
     except components can also be accessed by name using dot syntax `t.a` ([#22194]).
@@ -39,6 +66,12 @@ New language features
 
   * Field access via dot-syntax can now be overloaded by adding methods to
     `Base.getproperty` and `Base.setproperty!` ([#1974]).
+```julia
+help?> Base.getproperty
+  getproperty(value, name::Symbol)
+
+  The syntax a.b calls getproperty(a, :b).
+```
 
 Language changes
 ----------------
