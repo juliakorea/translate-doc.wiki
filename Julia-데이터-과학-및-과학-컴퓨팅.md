@@ -41,11 +41,11 @@ Julia는 데이터 과학을 위해 태어났습니다.
 
 
 
-뒤 웨화
+뒤 웨화 杜岳華
 
 Julia Taiwan 설립자 Yangming University 생의학 정보 석사, Cheng Kung University 의료 실험실 생명 공학 및 정보 공학과의 이중 전공, ITRI 인재 교육 연구소의 기계 학습 과정 강사. 수학, 컴퓨터 과학 및 자연 과학에 대한 열정 나는 전산 생물 학자이자 오픈 소스 소프트웨어의 기여자가되기를 희망합니다.
 
-후 샤오 웨이
+후 샤오 웨이 胡筱薇 
 
 Christian, Central University, Data Management 박사, 미국 Purdue University, Cranat School of Management의 방문 학자, 현재 Soochow University of Mass Data Management의 부교수, 대만 인공 지능 학교 강사 머신 러닝, 데이터 탐색, 소셜 네트워킹 및 스마트 커머스가 주요 연구 프로젝트이며, 최근에는 기업이 데이터 팀을 구축하고 데이터 과학 인재를 양성하도록 지원하기 위해 노력해 왔습니다.
 
