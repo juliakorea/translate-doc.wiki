@@ -1,5 +1,6 @@
 * 대만 Julia 서적 구글자동번역
-  - https://www.wunan.com.tw/bookdetail?NO=14622
+  - https://www.wunan.com.tw/bookdetail?NO=14622 (자동번역 잘 안되어 여기 위키에 복사붙여놓음)
+  - https://www.books.com.tw/products/0010841749 (자동번역 잘 되는 페이지)
 
 ![표지](https://www.wunan.com.tw/images/pic/1HAH.gif)
 
