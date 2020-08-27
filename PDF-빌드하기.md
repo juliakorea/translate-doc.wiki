@@ -1,8 +1,6 @@
 [[줄리아 문서 번역하기]]
 
-# TeX
- - http://www.tug.org/
- - http://www.ktug.org/
+* julia-1.5.1.pdf http://juliakorea.github.io/ko/latest/julia-1.5.1.pdf
 
 ### 텍 sty 글꼴 설정
 `translate-doc/tools/documenter.sty` 파일의 `setsansfont`, `setmonofont` 부분을 고칩니다.
@@ -26,3 +24,7 @@ const PAGES = [
     t_Manual => ["index.md", Manual[1]]
 ]
 ```
+
+# TeX
+ - http://www.tug.org/
+ - http://www.ktug.org/
